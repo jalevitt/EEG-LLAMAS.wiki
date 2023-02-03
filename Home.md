@@ -1,0 +1,15 @@
+EEG-LLAMAS is MATLAB based project to enable researchers to remove ballistocardiogram (BCG) artifacts in real time during EEG-fMRI experiments, and to simultaneously conduct neurofeedback experiments.
+
+It is under development by Joshua Levitt of the Lewis Lab at Boston university/MIT.
+For inquiries, please contact him at jalevitt@bu.edu
+
+It is dependent upon Labstreaminglayer, and on pyschtoolbox.
+
+Sections:
+Getting Started
+Interface
+Capabilities
+LLAMAS data structure
+Creating neurofeedback protocols
+
+
