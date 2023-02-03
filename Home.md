@@ -11,7 +11,7 @@ Sections:
 
 [Interface](https://github.com/jalevitt/EEG-LLAMAS/wiki/Interface)
 
-Capabilities
+Conducting a recording
 
 LLAMAS data structure
 
