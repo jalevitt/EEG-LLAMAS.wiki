@@ -54,4 +54,34 @@ This window is where you choose more detailed settings for your recording. Note 
 
 
 4-6: The Kalman filter options. The options effect the behavior of the Kalman filter, f you have chosen 'Kalman_chunk' as a post-processing option
-4. The reference channel selector toggle. By default, it is set at 'Channel Location' which means the farthest N reference channels will be used, where N is the value in field 5. If set to 'Spreadsheet,' all channels will be used. In either case, the available reference channels will be read from KalmanChannels.csv
+
+4. The reference channel selector toggle. By default, it is set at 'Channel Location' which means the farthest N reference channels will be used, where N is the value in field 5. If set to 'Spreadsheet,' all channels will be used and field 5 will be ignored. In either case, the available reference channels will be read from KalmanChannels.csv
+
+5. Sets the number of reference channels to use.
+
+6. Set the Kalman hyperparameters Q and R. You should tune these values using the SetParams function in the command window.
+
+7-9 The display options. These set the options for how the streaming data is displayed if you select the 'UpdateMainWindow' option for postprocessing. Use the Displaychannels.csv file to choose which channels will be plotted.
+
+7. Sets the number of times per second to refresh the display.
+
+8. Sets the number of seconds of data to display at once.
+
+9. Sets the y-axis scale bars for the display. if set to 0, the axis will auto-scale on each frame refresh.
+
+10-12 The Gradient Artifact Correction Options. Sets the GAC parameters, if the GAC option is selected in the main window.
+
+10. This sets what value in the trigger channel LLAMAS will search for as TR markers.
+
+11. You may set this manually to set how many EEG samples per TR at the native sample rate. If set to 0, LLAMAS will try to autodetect based on the modal interval between TR triggers.
+
+12. Sets the number of TRs to average to create the AAS template.
+
+13. Allows you to load settings from a saved settings file
+
+14. Allows you to save your settings to a file. note that this does not apply them to your next recording. to do that, use the 'store settings' button
+
+15. Stores your settings to the main window for your next recording.
+
+
+
