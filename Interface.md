@@ -38,5 +38,20 @@ The main window is the first component that opens when you run EEG_LLAMAS from t
 
 12. The stop button. Pressing this will end the current recording, and prompt you to save. You can also end recording by closing the streaming display figure. 
 
-13. 
+13. The Recording Name field. Allows you to give your recording a name. The raw data file and log file will automatically be saved with this name, in addition to the date and time.
 
+THE SETTINGS WINDOW
+
+![settingsfigure](https://user-images.githubusercontent.com/62147731/216682872-a15a40be-add7-423f-8517-7f9464c44362.jpg)
+
+This window is where you choose more detailed settings for your recording. Note that setting will carry over from one recording to the next, as long as you keep the same instance of the LLAMAS main window open. it has several subcomponents
+
+1. The post-processing functions menu. This menu will automatically populate with all the functions from your PostprocessingFunctions subfolder. This is where some basic options, like UpdateMainWindow (which plots your data in real time) and Kalman_chunk (which filters out BCG artifacts using a Kalman filter, are located, and where you should store any neurofeedback functions that you create.
+
+2. The add/delete buttons. The add button will add the selected function from the post-processing functions menu to the selected post-processing menu. Delete will remove the selected option from the selected post-processing menu. 
+
+3. The Selected post-processing menu. shows which functions have been selected, and will be implemented in the next recording when you press 'store settings' 
+
+
+4-6: The Kalman filter options. The options effect the behavior of the Kalman filter, f you have chosen 'Kalman_chunk' as a post-processing option
+4. The reference channel selector toggle. By default, it is set at 'Channel Location' which means the farthest N reference channels will be used, where N is the value in field 5. If set to 'Spreadsheet,' all channels will be used. In either case, the available reference channels will be read from KalmanChannels.csv
