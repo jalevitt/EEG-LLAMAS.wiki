@@ -7,9 +7,9 @@ It is dependent upon Labstreaminglayer, and on pyschtoolbox.
 
 Sections:
 
-Getting Started
+[Getting Started](https://github.com/jalevitt/EEG-LLAMAS/wiki/Getting-Started)
 
-Interface
+[Interface](https://github.com/jalevitt/EEG-LLAMAS/wiki/Interface)
 
 Capabilities
 
