@@ -6,10 +6,15 @@ For inquiries, please contact him at jalevitt@bu.edu
 It is dependent upon Labstreaminglayer, and on pyschtoolbox.
 
 Sections:
+
 Getting Started
+
 Interface
+
 Capabilities
+
 LLAMAS data structure
+
 Creating neurofeedback protocols
 
 
