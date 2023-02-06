@@ -9,14 +9,14 @@ This Wiki is intended to give a basic introduction to how to install and use LLA
 
 Sections:
 
-[Getting Started](https://github.com/jalevitt/EEG-LLAMAS/wiki/Getting-Started)
+1. [Getting Started](https://github.com/jalevitt/EEG-LLAMAS/wiki/Getting-Started)
 
-[Interface](https://github.com/jalevitt/EEG-LLAMAS/wiki/Interface)
+2. [Interface](https://github.com/jalevitt/EEG-LLAMAS/wiki/Interface)
 
-[Conducting a recording](https://github.com/jalevitt/EEG-LLAMAS/wiki/Conducting-a-Recording)
+3. [Conducting a recording](https://github.com/jalevitt/EEG-LLAMAS/wiki/Conducting-a-Recording)
 
-[LLAMAS data structure](https://github.com/jalevitt/EEG-LLAMAS/wiki/LLAMAS-Data-Structure)
+4. [LLAMAS data structure](https://github.com/jalevitt/EEG-LLAMAS/wiki/LLAMAS-Data-Structure)
 
-[Creating neurofeedback protocols](https://github.com/jalevitt/EEG-LLAMAS/wiki/Create-neurofeedback-protocols)
+5. [Creating neurofeedback protocols](https://github.com/jalevitt/EEG-LLAMAS/wiki/Create-neurofeedback-protocols)
 
 
