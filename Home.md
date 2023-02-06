@@ -13,7 +13,7 @@ Sections:
 
 [Conducting a recording](https://github.com/jalevitt/EEG-LLAMAS/wiki/Conducting-a-Recording)
 
-LLAMAS data structure
+[LLAMAS data structure](https://github.com/jalevitt/EEG-LLAMAS/wiki/LLAMAS-Data-Structure)
 
 Creating neurofeedback protocols
 
