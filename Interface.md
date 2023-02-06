@@ -59,11 +59,11 @@ This window is where you choose more detailed settings for your recording. Note 
 
 5. Sets the number of reference channels to use.
 
-6. Set the Kalman hyperparameters Q and R. You should tune these values using the SetParams function in the command window.
+6. Set the Kalman hyperparameters Q and R. You should tune these values using the SetParams function (from the 'Extras' folder) in the command window.
 
 7-9 The display options. These set the options for how the streaming data is displayed if you select the 'UpdateMainWindow' option for postprocessing. Use the Displaychannels.csv file to choose which channels will be plotted.
 
-7. Sets the number of times per second to refresh the display.
+7. Sets the number of times per second to refresh the display. Higher frame rates are computationally intensive, which can impact latency and performance negatively. Your optimal settings will ultimately depend upon your hardware, but we recommend starting with a frame rate of 1 unless there is a reason you need to visualize more quickly.
 
 8. Sets the number of seconds of data to display at once.
 
@@ -83,5 +83,19 @@ This window is where you choose more detailed settings for your recording. Note 
 
 15. Stores your settings to the main window for your next recording. Note that this is button you should use to actually enact your settings.
 
+
+THE STREAMING DISPLAY FIGURE
+
+![image](https://user-images.githubusercontent.com/62147731/217003315-d70e35cb-f780-4a33-b786-6b9a3ba5f4a0.png)
+
+This is where your data will be displayed in real time as it is collected, assuming you have selected 'updateMainWindow' from the settings panel. Note that if this setting is not selected, this window will still be created, and data will be collected, but it will not be displayed, and this figure will remain blank. 
+
+To control which channels are plotted, use the DisplayChannels.csv file. The data will be from the downsampled signals, and if KalmanChunk is selected from the setting menu, it will display the Kalman filtered signals for the selected channels which are also Kalman filter targets. Note that the channel indicated by the 'Primary Channel' field in the main window will always be displayed, assuming you have selected 'updateMainWindow.'
+
+They y-axis scale bars, x-axis scale, and frame rate can be controlled in the settings panel, see components 7-9.
+
+Closing this window will end your recording.
+
+The channel names displayed here assume you are working with 64-channel BrainCap MR equipment. If this is not what you are using, consider changing the generateLabelNames.m and ChannelNames.mat files
 
 
