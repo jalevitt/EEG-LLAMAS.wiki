@@ -15,6 +15,6 @@ Sections:
 
 [LLAMAS data structure](https://github.com/jalevitt/EEG-LLAMAS/wiki/LLAMAS-Data-Structure)
 
-Creating neurofeedback protocols
+[Creating neurofeedback protocols](https://github.com/jalevitt/EEG-LLAMAS/wiki/Create-neurofeedback-protocols)
 
 
