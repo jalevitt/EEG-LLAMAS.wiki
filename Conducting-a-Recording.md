@@ -24,4 +24,14 @@ You should also make sure that you have navigated to your EEG_LLAMAS folder with
 
 3. STARTING A RECORDING
 
-Once you have set up equipment, checked impedances, created an LSL stream, and confirmed your settings, you can begin a new recording. To do this, press 'Begin Recording.' You will see several lines of text output in your MATLAB command window. If MATLAB hangs after printing 'Resolving an EEG stream...' then it is likely that you need to double check the availability of your LSL stream.
+Once you have set up equipment, checked impedances, created an LSL stream, and confirmed your settings, you can begin a new recording. To do this, press 'Begin Recording.' You will see several lines of text output in your MATLAB command window. If MATLAB hangs after printing 'Resolving an EEG stream...' then LLAMAS is having trouble finding an LSL stream, and it is likely that you need to double check the availability of your LSL stream.
+
+There will likely be a pause of several seconds, and then data will begin streaming into the Streaming Figure Window (assuming you have updateMainWindow selected as an option). You may hear a series of 5 clicks from your computer at the beginning of your recording, if you have PsychToolBox installed. This is to test that audio output is working properly, and can be commented out if desired. 
+
+During your recording, you may see integers being continuously printed into you MATLAB command window. This is a display of your chunk size, i.e. how many samples are being received at once from LSL at your downsampled frequency. This allows you to monitor performance/latency in real time as data is being collected, and see if there are spikes in latency, as indicated by sudden increases chunk size. 
+
+While your data is being collected, raw data (not downsampled or preprocessed) is written into a .txt file into your Recordings folder (or wherever else you have chosen with the 'Set Path' button). This is a safeguard against potential crashes or runtime errors. In the event of a crash or error, this .txt file should still exist, and therefore a copy of your data. LLAMAS will also create a .txt log file which contains some basic information about the recording.
+
+4. ENDING YOUR RECORDING
+
+To end a recording, you can close the streaming data window, or you can press the stop switch in the main window. In either case, you will soon be prompted to save your recording. This may take several seconds. After this is done, the EEG variable from LLAMAS, which contains your data will be exported to your MATLAB workspace. You can use the 'Save' button to re-save your recording if you wish. You can now begin a new recording if you wish; your setting will be stored from the previous recordings. 
