@@ -11,7 +11,7 @@ Sections:
 
 [Interface](https://github.com/jalevitt/EEG-LLAMAS/wiki/Interface)
 
-[Conducting a recording] (https://github.com/jalevitt/EEG-LLAMAS/wiki/Conducting-a-Recording)
+[Conducting a recording](https://github.com/jalevitt/EEG-LLAMAS/wiki/Conducting-a-Recording)
 
 LLAMAS data structure
 
