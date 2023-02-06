@@ -81,7 +81,7 @@ This window is where you choose more detailed settings for your recording. Note 
 
 14. Allows you to save your settings to a file. note that this does not apply them to your next recording. to do that, use the 'store settings' button
 
-15. Stores your settings to the main window for your next recording.
+15. Stores your settings to the main window for your next recording. Note that this is button you should use to actually enact your settings.
 
 
 
