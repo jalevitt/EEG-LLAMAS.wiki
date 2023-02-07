@@ -1,5 +1,7 @@
 GETTING STARTED WITH LLAMAS
 
+***
+
 To use LLAMAS, you will need to install a few dependencies first.
 
 1. You will need a licensed install of MATLAB 2021a or newer, in addition to the MATLAB signal processing toolbox.
