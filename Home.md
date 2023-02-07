@@ -5,6 +5,8 @@ For inquiries, please contact him at jalevitt@bu.edu
 
 It is dependent upon Labstreaminglayer, and on pyschtoolbox.
 
+***
+
 This Wiki is intended to give a basic introduction to how to install and use LLAMAS to conduct recordings, remove artifacts, and implement neurofeedback 
 
 Sections:
