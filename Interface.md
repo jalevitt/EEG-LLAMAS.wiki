@@ -1,5 +1,7 @@
 THE LLAMAS UI
 
+***
+
 There are three main components to the LLAMAS interface: the main window, the settings window, and the streaming display figure.
 
 THE MAIN WINDOW 
@@ -39,6 +41,8 @@ The main window is the first component that opens when you run EEG_LLAMAS from t
 12. The stop button. Pressing this will end the current recording, and prompt you to save. You can also end recording by closing the streaming display figure. 
 
 13. The Recording Name field. Allows you to give your recording a name. The raw data file and log file will automatically be saved with this name, in addition to the date and time.
+
+***
 
 THE SETTINGS WINDOW
 
@@ -83,6 +87,7 @@ This window is where you choose more detailed settings for your recording. Note 
 
 15. Stores your settings to the main window for your next recording. Note that this is button you should use to actually enact your settings.
 
+***
 
 THE STREAMING DISPLAY FIGURE
 
