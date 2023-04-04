@@ -10,7 +10,7 @@ Here are some of the more pertinent fields of this variable:
 
 **Recording** - This field stores the downsampled EEG data in column vectors. The last column will be timestamps (note that timestamps may be unreliably due to unresolved bugs - in practice you should infer timestamps from your sample rate) and if you are using triggers, the penultimate column will contain your triggers. All other columns will contain EEG data. Units for EEG channels will generally be in uV, although this could depend upon how you are feeding data into LSL.
 
-**Recording_orig** - This contains zero-padded data at your native (non-downsampled) sample rate because this is takes up tons of memory, only the last couple minutes of data are stored here. If you need access to the full recording at the native sample rate, please see the .txt file which is created automatically with your recording.
+**Recording_orig** - This contains zero-padded data at your native (non-downsampled) sample rate. Because this is takes up tons of memory, only the last couple minutes of data are stored here. If you need access to the full recording at the native sample rate, please see the .txt file which is created automatically with your recording.
 
 **Kalman_Signal** - This contains your Kalman filtered data, assuming you have selected 'Kalman_chunk' from the setting menu.
 
@@ -22,7 +22,7 @@ Here are some of the more pertinent fields of this variable:
 
 **Latency** - This is a vector showing how much time elapsed between the receipt of a chunk and the completion of processing of that chunk. Units in seconds.
 
-**KeyPresses** - This stores keyboard presses during the recording. This capability has not been thoroughly tested, use at your won risk.
+**KeyPresses** - This stores keyboard presses during the recording. This capability has not been thoroughly tested, use at your own risk.
 
 **vars** - This is a struct that contains a large number of fields that are mostly useful for backend development.
 
