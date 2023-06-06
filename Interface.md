@@ -50,7 +50,7 @@ THE SETTINGS WINDOW
 
 This window is where you choose more detailed settings for your recording. Note that setting will carry over from one recording to the next, as long as you keep the same instance of the LLAMAS main window open. it has several subcomponents
 
-1. The post-processing functions menu. This menu will automatically populate with all the functions from your PostprocessingFunctions subfolder. This is where some basic options, like UpdateMainWindow (which plots your data in real time) and Kalman_chunk (which filters out BCG artifacts using a Kalman filter, are located, and where you should store any neurofeedback functions that you create.
+1. The post-processing functions menu. This menu will automatically populate with all the functions from your PostprocessingFunctions subfolder. This is where some basic options, like UpdateMainWindow (which plots your data in real time) and Kalman_chunk (which filters out BCG artifacts using a Kalman filter, are located, and where you should store any neurofeedback functions that you create. We have recently added the Kalman_cwl function, which is an adaptation of the Kalman filter for use with a BrainProducts carbon wire loop caps, without the need for a reference layer. We have not validated this method as extensively as the Kalman_chunk method, so please use at your own risk. 
 
 2. The add/delete buttons. The add button will add the selected function from the post-processing functions menu to the selected post-processing menu. Delete will remove the selected option from the selected post-processing menu. 
 
