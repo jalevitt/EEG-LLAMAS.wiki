@@ -21,4 +21,8 @@ Sections:
 
 5. [Creating neurofeedback protocols](https://github.com/jalevitt/EEG-LLAMAS/wiki/Create-neurofeedback-protocols)
 
+***
 
+Recent Updates:
+
+6/6/23 - We have added the Kalman_cwl function in the postprocesing folder, which is an adaptation of the Kalman filter for use with a BrainProducts carbon wire loop cap, without the need for a reference layer. Initial results are very promising, but we have not validated this method as extensively as the Kalman_chunk method, so please use at your own risk. 
